@@ -1,0 +1,64 @@
+{
+    "holidays": [
+        {
+            "name": " New Year",
+            "description": "New Year's Day is the first day of the year.",
+            "date": "2019-01-01",
+            "type": "National Holiday"
+        },
+        {
+            "name": "Martin Luther King Jr. Day",
+            "description": "Honors the civil rights leader Martin Luther King Jr.",
+            "date": "2019-01-21",
+            "type": "National Holiday"
+        },
+        {
+            "name": "Valentine's Day",
+            "description": "A day celebrating love and affection.",
+            "date": "2019-02-14",
+            "type": "Observance"
+        },
+        {
+            "name": "Easter Sunday",
+            "description": "Christian holiday celebrating the resurrection of Jesus.",
+            "date": "2019-04-21",
+            "type": "Religious Holiday"
+        },
+        {
+            "name": "Memorial Day",
+            "description": "Honors military personnel who died in service.",
+            "date": "2019-05-27",
+            "type": "National Holiday"
+        },
+        {
+            "name": "Independence Day",
+            "description": "Celebrates the independence of the United States.",
+            "date": "2019-07-04",
+            "type": "National Holiday"
+        },
+        {
+            "name": "Labor Day",
+            "description": "Honors the American labor movement.",
+            "date": "2019-09-02",
+            "type": "National Holiday"
+        },
+        {
+            "name": "Halloween",
+            "description": "A celebration observed on October 31.",
+            "date": "2019-10-31",
+            "type": "Observance"
+        },
+        {
+            "name": "Thanksgiving Day",
+            "description": "A day of giving thanks.",
+            "date": "2019-11-28",
+            "type": "National Holiday"
+        },
+        {
+            "name": "Christmas Day",
+            "description": "Celebrates the birth of Jesus Christ.",
+            "date": "2019-12-25",
+            "type": "National Holiday"
+        }
+    ]
+}

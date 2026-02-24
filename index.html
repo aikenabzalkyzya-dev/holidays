@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Holiday Search</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #2f25be;
+      padding: 40px;
+      border-radius: 15px;
+      width: 600px;
+      text-align: center;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      width: 350px;
+    }
+
+    button {
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .result {
+      background: white;
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2 style="color:white;">Search Holiday</h2>
+    <input type="text" placeholder="Enter holiday name">
+    <button>Search</button>
+    <div class="result">About holiday</div>
+  </div>
+
+  <script>
+
+    let btn = document.querySelector("button");
+    let input = document.querySelector("input");
+    let result = document.querySelector(".result");
+
+    btn.addEventListener("click", async function () {
+
+      let response = await fetch("holidays.json");
+      let data = await response.json();
+
+      let value = input.value.trim().toLowerCase();
+
+      let holiday = data.holidays.find(h =>
+        h.name.toLowerCase() === value
+      );
+
+      if (holiday) {
+        result.innerHTML = `
+            <h3>${holiday.name}</h3>
+            <p>${holiday.description}</p>
+            <p><strong>Date:</strong> ${holiday.date}</p>
+            <p><strong>Type:</strong> ${holiday.type}</p>
+        `;
+      } else {
+        result.textContent = "Holiday not found";
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>
